@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Mirepoix — 3D Culinary Menu",
+  "description": "Interactive 3D fine-dining menu featuring exploded ingredient views, provenance details, and tactile dish inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
